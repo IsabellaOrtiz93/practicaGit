@@ -27,11 +27,11 @@ namespace WinFormsApp1
             //Leo el telegrama  
             textoTelegrama = txtTelegrama.Text;
             // telegrama urgente? 
-            if (chkUrgente.Checked)
+            if (rUrgente.Checked)
             {
                 tipoTelegrama = 'u';
             }
-            else
+            if (rOrdinario.Checked) 
             {
                 tipoTelegrama = 'o';
             }

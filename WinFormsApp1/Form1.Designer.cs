@@ -32,8 +32,9 @@
             txtTelegrama = new TextBox();
             label2 = new Label();
             txtPrecio = new TextBox();
-            chkUrgente = new CheckBox();
             button1 = new Button();
+            rUrgente = new RadioButton();
+            rOrdinario = new RadioButton();
             SuspendLayout();
             // 
             // label1
@@ -70,16 +71,6 @@
             txtPrecio.Size = new Size(100, 23);
             txtPrecio.TabIndex = 3;
             // 
-            // chkUrgente
-            // 
-            chkUrgente.AutoSize = true;
-            chkUrgente.Location = new Point(70, 176);
-            chkUrgente.Name = "chkUrgente";
-            chkUrgente.Size = new Size(73, 19);
-            chkUrgente.TabIndex = 4;
-            chkUrgente.Text = "Urgente?";
-            chkUrgente.UseVisualStyleBackColor = true;
-            // 
             // button1
             // 
             button1.Location = new Point(410, 210);
@@ -90,13 +81,36 @@
             button1.UseVisualStyleBackColor = true;
             button1.Click += button1_Click;
             // 
+            // rUrgente
+            // 
+            rUrgente.AutoSize = true;
+            rUrgente.Location = new Point(70, 175);
+            rUrgente.Name = "rUrgente";
+            rUrgente.Size = new Size(72, 19);
+            rUrgente.TabIndex = 6;
+            rUrgente.TabStop = true;
+            rUrgente.Text = "Urgente?";
+            rUrgente.UseVisualStyleBackColor = true;
+            // 
+            // rOrdinario
+            // 
+            rOrdinario.AutoSize = true;
+            rOrdinario.Location = new Point(162, 175);
+            rOrdinario.Name = "rOrdinario";
+            rOrdinario.Size = new Size(80, 19);
+            rOrdinario.TabIndex = 7;
+            rOrdinario.TabStop = true;
+            rOrdinario.Text = "Ordinario?";
+            rOrdinario.UseVisualStyleBackColor = true;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(588, 320);
+            Controls.Add(rOrdinario);
+            Controls.Add(rUrgente);
             Controls.Add(button1);
-            Controls.Add(chkUrgente);
             Controls.Add(txtPrecio);
             Controls.Add(label2);
             Controls.Add(txtTelegrama);
@@ -114,7 +128,8 @@
         private TextBox txtTelegrama;
         private Label label2;
         private TextBox txtPrecio;
-        private CheckBox chkUrgente;
         private Button button1;
+        private RadioButton rUrgente;
+        private RadioButton rOrdinario;
     }
 }
